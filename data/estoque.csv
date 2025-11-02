@@ -1,0 +1,3 @@
+id,nome,categoria,quantidade,pontoDePedido,validade,precoUnitario,fornecedor
+P001,Cimento CP-II,Material Básico,120,30,2025-12-01,38.50,Cimento Brasil
+P002,Tinta Acrílica Branca,Linha Premium,85,20,2026-03-10,115.00,TintasCor
